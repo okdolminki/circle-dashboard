@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T08:33:04+00:00",
+ "fetched_at": "2026-12-01T02:20:06+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -8,7 +8,7 @@
   "circle_cik": "0001876042"
  },
  "sofr_quarterly_avg": {
-  "2026Q4": 3.9076,
+  "2026Q4": 3.9095,
   "2026Q3": 3.6698,
   "2026Q2": 3.619,
   "2026Q1": 3.6577,
@@ -220,7 +220,7 @@
    "net_reserve_margin_pct": 37.2,
    "other_share_pct": 4.78,
    "fee_drag_bps_theory": 14.4,
-   "usdc_avg": 76114021635,
+   "usdc_avg": 76118225930,
    "usdc_avg_source": "DefiLlama 근사",
    "rrr_pct": 3.854,
    "sofr_avg_pct": 3.9939,
@@ -325,6 +325,12 @@
  ],
  "filings": [
   {
+   "form": "4",
+   "date": "2026-11-30",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000318/xslF345X06/wk-form4_1796074680.xml"
+  },
+  {
    "form": "144",
    "date": "2026-11-25",
    "desc": "144",
@@ -389,21 +395,11 @@
    "date": "2026-11-03",
    "desc": "FORM 4",
    "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000303/xslF345X06/wk-form4_1793743637.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-03",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000302/xslF345X06/wk-form4_1793743548.xml"
   }
  ],
  "usdc": {
-  "circulating": 69284185636.05676,
+  "circulating": 69245327236.3778,
   "history": [
-   [
-    1761523200,
-    75840742436
-   ],
    [
     1761609600,
     75696212654
@@ -1999,18 +1995,18 @@
    [
     1795996800,
     69378356989
+   ],
+   [
+    1796083200,
+    69294692829
    ]
   ]
  },
  "usyc": {
-  "aum": 2168491457,
-  "updated": "2026-11-30T08:32:58.000Z"
+  "aum": 2183603334,
+  "updated": "2026-12-01T02:19:54.000Z"
  },
  "sofr": [
-  {
-   "date": "2026-11-12",
-   "rate": 3.9
-  },
   {
    "date": "2026-11-13",
    "rate": 3.9
@@ -2046,28 +2042,24 @@
   {
    "date": "2026-11-25",
    "rate": 3.95
+  },
+  {
+   "date": "2026-11-27",
+   "rate": 3.98
   }
  ],
  "treasury": {
-  "Date": "11/27/2026",
-  "1 Mo": "4.27",
-  "3 Mo": "4.35",
-  "6 Mo": "4.46",
-  "1 Yr": "4.61"
+  "Date": "11/30/2026",
+  "1 Mo": "4.28",
+  "3 Mo": "4.32",
+  "6 Mo": "4.50",
+  "1 Yr": "4.64"
  },
  "crcl": {
-  "price": 49.29,
+  "price": 48.35,
   "high52w": 140.0,
   "low52w": 43.11,
   "history": [
-   [
-    1779975000,
-    108.24
-   ],
-   [
-    1780061400,
-    113.0
-   ],
    [
     1780320600,
     104.97
@@ -2575,15 +2567,15 @@
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 69284185636.05676,
-  "sofr_latest": 3.95,
+  "usdc_circulating": 69245327236.3778,
+  "sofr_latest": 3.98,
   "fee_drag_bps": 14.4,
-  "implied_rrr_pct": 3.806,
-  "gross_income_run_rate": 2637080816.842466,
-  "per_100bp_gross": 692841856.3605677,
-  "per_25bp_gross": 173210464.09014192,
-  "per_100bp_net_to_circle": 354735030.4566107,
-  "per_25bp_net_to_circle": 88683757.61415267,
+  "implied_rrr_pct": 3.836,
+  "gross_income_run_rate": 2656375394.376478,
+  "per_100bp_gross": 692453272.3637781,
+  "per_25bp_gross": 173113318.09094453,
+  "per_100bp_net_to_circle": 354536075.4502544,
+  "per_25bp_net_to_circle": 88634018.8625636,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
