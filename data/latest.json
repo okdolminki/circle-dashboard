@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T07:34:42+00:00",
+ "fetched_at": "2026-12-04T07:58:40+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -8,7 +8,7 @@
   "circle_cik": "0001876042"
  },
  "sofr_quarterly_avg": {
-  "2026Q4": 3.9151,
+  "2026Q4": 3.9169,
   "2026Q3": 3.6698,
   "2026Q2": 3.619,
   "2026Q1": 3.6577,
@@ -220,7 +220,7 @@
    "net_reserve_margin_pct": 37.2,
    "other_share_pct": 4.78,
    "fee_drag_bps_theory": 14.4,
-   "usdc_avg": 76130350999,
+   "usdc_avg": 76134906656,
    "usdc_avg_source": "DefiLlama 근사",
    "rrr_pct": 3.853,
    "sofr_avg_pct": 3.9939,
@@ -325,6 +325,42 @@
  ],
  "filings": [
   {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000324/xslF345X06/wk-form4_1796335517.xml"
+  },
+  {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187440926000001/xslF345X06/wk-form4_1796335415.xml"
+  },
+  {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000323/xslF345X06/wk-form4_1796335384.xml"
+  },
+  {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000322/xslF345X06/wk-form4_1796335356.xml"
+  },
+  {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000321/xslF345X06/wk-form4_1796335245.xml"
+  },
+  {
+   "form": "4",
+   "date": "2026-12-03",
+   "desc": "FORM 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000320/xslF345X06/wk-form4_1796335218.xml"
+  },
+  {
    "form": "144",
    "date": "2026-12-02",
    "desc": "144",
@@ -359,51 +395,11 @@
    "date": "2026-11-25",
    "desc": "144",
    "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326008307/xsl144X01/primary_doc.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-13",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000316/xslF345X06/wk-form4_1794607379.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-13",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000315/xslF345X06/wk-form4_1794607336.xml"
-  },
-  {
-   "form": "144",
-   "date": "2026-11-12",
-   "desc": "144",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000195917326007967/xsl144X01/primary_doc.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-10",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000314/xslF345X06/wk-form4_1794347467.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-09",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000313/xslF345X06/wk-form4_1794261401.xml"
-  },
-  {
-   "form": "4",
-   "date": "2026-11-09",
-   "desc": "FORM 4",
-   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000312/xslF345X06/wk-form4_1794261373.xml"
   }
  ],
  "usdc": {
-  "circulating": 68467098713.24525,
+  "circulating": 68251006424.019585,
   "history": [
-   [
-    1761782400,
-    75847900221
-   ],
    [
     1761868800,
     75570479746
@@ -1999,18 +1995,18 @@
    [
     1796256000,
     68607024813
+   ],
+   [
+    1796342400,
+    68478535601
    ]
   ]
  },
  "usyc": {
-  "aum": 2233454192,
-  "updated": "2026-12-03T07:33:57.000Z"
+  "aum": 2233370001,
+  "updated": "2026-12-04T07:57:47.000Z"
  },
  "sofr": [
-  {
-   "date": "2026-11-17",
-   "rate": 3.92
-  },
   {
    "date": "2026-11-18",
    "rate": 3.9
@@ -2046,18 +2042,24 @@
   {
    "date": "2026-12-01",
    "rate": 4.02
+  },
+  {
+   "date": "2026-12-02",
+   "rate": 3.99
   }
  ],
- "treasury": null,
+ "treasury": {
+  "Date": "12/03/2026",
+  "1 Mo": "4.29",
+  "3 Mo": "4.34",
+  "6 Mo": "4.52",
+  "1 Yr": "4.71"
+ },
  "crcl": {
-  "price": 50.39,
+  "price": 45.61,
   "high52w": 140.0,
   "low52w": 43.11,
   "history": [
-   [
-    1780493400,
-    90.13
-   ],
    [
     1780579800,
     90.54
@@ -2561,19 +2563,23 @@
    [
     1796221800,
     50.39
+   ],
+   [
+    1796308200,
+    45.61
    ]
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 68467098713.24525,
-  "sofr_latest": 4.02,
+  "usdc_circulating": 68251006424.019585,
+  "sofr_latest": 3.99,
   "fee_drag_bps": 14.4,
-  "implied_rrr_pct": 3.876,
-  "gross_income_run_rate": 2653907986.9030695,
-  "per_100bp_gross": 684670987.1324525,
-  "per_25bp_gross": 171167746.78311312,
-  "per_100bp_net_to_circle": 350551545.4118157,
-  "per_25bp_net_to_circle": 87637886.35295393,
+  "implied_rrr_pct": 3.846,
+  "gross_income_run_rate": 2625056558.879357,
+  "per_100bp_gross": 682510064.2401959,
+  "per_25bp_gross": 170627516.06004897,
+  "per_100bp_net_to_circle": 349445152.8909803,
+  "per_25bp_net_to_circle": 87361288.22274508,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
