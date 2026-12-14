@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T21:46:43+00:00",
+ "fetched_at": "2026-12-14T14:18:23+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -8,7 +8,7 @@
   "circle_cik": "0001876042"
  },
  "sofr_quarterly_avg": {
-  "2026Q4": 3.9215,
+  "2026Q4": 3.9257,
   "2026Q3": 3.6698,
   "2026Q2": 3.619,
   "2026Q1": 3.6577,
@@ -220,11 +220,11 @@
    "net_reserve_margin_pct": 37.2,
    "other_share_pct": 4.78,
    "fee_drag_bps_theory": 14.4,
-   "usdc_avg": 76294400361,
+   "usdc_avg": 76314088888,
    "usdc_avg_source": "DefiLlama 근사",
-   "rrr_pct": 3.845,
+   "rrr_pct": 3.844,
    "sofr_avg_pct": 3.9939,
-   "rrr_sofr_spread_bps": 14.9,
+   "rrr_sofr_spread_bps": 15.0,
    "adj_opex": 132806000.0,
    "adj_ebitda": 175910000.0,
    "on_platform_pct": null,
@@ -398,12 +398,8 @@
   }
  ],
  "usdc": {
-  "circulating": 69674117681.04497,
+  "circulating": 69622875039.11821,
   "history": [
-   [
-    1762646400,
-    75270596942
-   ],
    [
     1762732800,
     75286680768
@@ -1999,18 +1995,18 @@
    [
     1797120000,
     69744066497
+   ],
+   [
+    1797206400,
+    69674354396
    ]
   ]
  },
  "usyc": {
-  "aum": 2521087262,
-  "updated": "2026-12-13T21:45:54.000Z"
+  "aum": 2521097730,
+  "updated": "2026-12-14T14:17:58.000Z"
  },
  "sofr": [
-  {
-   "date": "2026-11-27",
-   "rate": 3.98
-  },
   {
    "date": "2026-11-30",
    "rate": 4.03
@@ -2046,6 +2042,10 @@
   {
    "date": "2026-12-10",
    "rate": 4.15
+  },
+  {
+   "date": "2026-12-11",
+   "rate": 4.13
   }
  ],
  "treasury": {
@@ -2571,15 +2571,15 @@
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 69674117681.04497,
-  "sofr_latest": 4.15,
+  "usdc_circulating": 69622875039.11821,
+  "sofr_latest": 4.13,
   "fee_drag_bps": 14.4,
-  "implied_rrr_pct": 4.006,
-  "gross_income_run_rate": 2791270567.714488,
-  "per_100bp_gross": 696741176.8104497,
-  "per_25bp_gross": 174185294.20261243,
-  "per_100bp_net_to_circle": 356731482.52695024,
-  "per_25bp_net_to_circle": 89182870.63173756,
+  "implied_rrr_pct": 3.986,
+  "gross_income_run_rate": 2775293120.2343225,
+  "per_100bp_gross": 696228750.3911821,
+  "per_25bp_gross": 174057187.59779552,
+  "per_100bp_net_to_circle": 356469120.2002852,
+  "per_25bp_net_to_circle": 89117280.0500713,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
