@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T21:08:27+00:00",
+ "fetched_at": "2026-12-17T05:59:02+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -220,9 +220,9 @@
    "net_reserve_margin_pct": 37.2,
    "other_share_pct": 4.78,
    "fee_drag_bps_theory": 14.4,
-   "usdc_avg": 76349788377,
+   "usdc_avg": 76366687190,
    "usdc_avg_source": "DefiLlama 근사",
-   "rrr_pct": 3.842,
+   "rrr_pct": 3.841,
    "sofr_avg_pct": 3.9939,
    "rrr_sofr_spread_bps": 15.2,
    "adj_opex": 132806000.0,
@@ -398,12 +398,8 @@
   }
  ],
  "usdc": {
-  "circulating": 69017753476.19258,
+  "circulating": 69188816445.5954,
   "history": [
-   [
-    1762905600,
-    75521746519
-   ],
    [
     1762992000,
     75497268746
@@ -1999,12 +1995,16 @@
    [
     1797379200,
     69049349355
+   ],
+   [
+    1797465600,
+    69157702359
    ]
   ]
  },
  "usyc": {
   "aum": 2521359264,
-  "updated": "2026-12-16T21:07:56.000Z"
+  "updated": "2026-12-17T05:58:56.000Z"
  },
  "sofr": [
   {
@@ -2056,7 +2056,7 @@
   "1 Yr": "4.69"
  },
  "crcl": {
-  "price": 40.68,
+  "price": 40.71,
   "high52w": 140.0,
   "low52w": 39.22,
   "history": [
@@ -2566,20 +2566,20 @@
    ],
    [
     1797431400,
-    40.68
+    40.71
    ]
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 69017753476.19258,
+  "usdc_circulating": 69188816445.5954,
   "sofr_latest": 4.2,
   "fee_drag_bps": 14.4,
   "implied_rrr_pct": 4.056,
-  "gross_income_run_rate": 2799484312.9506283,
-  "per_100bp_gross": 690177534.7619258,
-  "per_25bp_gross": 172544383.69048145,
-  "per_100bp_net_to_circle": 353370897.798106,
-  "per_25bp_net_to_circle": 88342724.4495265,
+  "gross_income_run_rate": 2806422934.9029517,
+  "per_100bp_gross": 691888164.455954,
+  "per_25bp_gross": 172972041.1139885,
+  "per_100bp_net_to_circle": 354246740.20144844,
+  "per_25bp_net_to_circle": 88561685.05036211,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
