@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T12:27:30+00:00",
+ "fetched_at": "2026-12-20T21:41:32+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -398,7 +398,7 @@
   }
  ],
  "usdc": {
-  "circulating": 69305110819.8626,
+  "circulating": 69295861221.74826,
   "history": [
    [
     1763251200,
@@ -2004,7 +2004,7 @@
  },
  "usyc": {
   "aum": 2522393259,
-  "updated": "2026-12-20T12:26:58.000Z"
+  "updated": "2026-12-20T21:40:54.000Z"
  },
  "sofr": [
   {
@@ -2571,15 +2571,15 @@
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 69305110819.8626,
+  "usdc_circulating": 69295861221.74826,
   "sofr_latest": 4.17,
   "fee_drag_bps": 14.4,
   "implied_rrr_pct": 4.026,
-  "gross_income_run_rate": 2790348510.8071437,
-  "per_100bp_gross": 693051108.1986259,
-  "per_25bp_gross": 173262777.04965648,
-  "per_100bp_net_to_circle": 354842167.3976965,
-  "per_25bp_net_to_circle": 88710541.84942412,
+  "gross_income_run_rate": 2789976105.3377843,
+  "per_100bp_gross": 692958612.2174826,
+  "per_25bp_gross": 173239653.05437064,
+  "per_100bp_net_to_circle": 354794809.45535105,
+  "per_25bp_net_to_circle": 88698702.36383776,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
