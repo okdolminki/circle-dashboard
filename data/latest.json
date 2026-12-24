@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-24T06:14:44+00:00",
+ "fetched_at": "2026-12-24T13:58:53+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -8,7 +8,7 @@
   "circle_cik": "0001876042"
  },
  "sofr_quarterly_avg": {
-  "2026Q4": 3.9566,
+  "2026Q4": 3.9607,
   "2026Q3": 3.6698,
   "2026Q2": 3.619,
   "2026Q1": 3.6577,
@@ -398,7 +398,7 @@
   }
  ],
  "usdc": {
-  "circulating": 68585731780.92439,
+  "circulating": 68650749881.76895,
   "history": [
    [
     1763596800,
@@ -2004,13 +2004,9 @@
  },
  "usyc": {
   "aum": 2523250475,
-  "updated": "2026-12-24T06:13:57.000Z"
+  "updated": "2026-12-24T13:57:42.000Z"
  },
  "sofr": [
-  {
-   "date": "2026-12-09",
-   "rate": 3.91
-  },
   {
    "date": "2026-12-10",
    "rate": 4.15
@@ -2046,6 +2042,10 @@
   {
    "date": "2026-12-22",
    "rate": 4.17
+  },
+  {
+   "date": "2026-12-23",
+   "rate": 4.19
   }
  ],
  "treasury": {
@@ -2567,19 +2567,23 @@
    [
     1797949800,
     46.59
+   ],
+   [
+    1798036200,
+    46.82
    ]
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 68585731780.92439,
-  "sofr_latest": 4.17,
+  "usdc_circulating": 68650749881.76895,
+  "sofr_latest": 4.19,
   "fee_drag_bps": 14.4,
-  "implied_rrr_pct": 4.026,
-  "gross_income_run_rate": 2761385015.8172216,
-  "per_100bp_gross": 685857317.8092439,
-  "per_25bp_gross": 171464329.45231098,
-  "per_100bp_net_to_circle": 351158946.7183329,
-  "per_25bp_net_to_circle": 87789736.67958322,
+  "implied_rrr_pct": 4.046,
+  "gross_income_run_rate": 2777732911.5661592,
+  "per_100bp_gross": 686507498.8176895,
+  "per_25bp_gross": 171626874.70442238,
+  "per_100bp_net_to_circle": 351491839.3946571,
+  "per_25bp_net_to_circle": 87872959.84866427,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
