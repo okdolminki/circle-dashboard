@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T22:34:16+00:00",
+ "fetched_at": "2026-12-29T07:15:48+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -220,11 +220,11 @@
    "net_reserve_margin_pct": 37.2,
    "other_share_pct": 4.78,
    "fee_drag_bps_theory": 14.4,
-   "usdc_avg": 76966856181,
+   "usdc_avg": 77059792319,
    "usdc_avg_source": "DefiLlama 근사",
-   "rrr_pct": 3.811,
+   "rrr_pct": 3.807,
    "sofr_avg_pct": 3.9939,
-   "rrr_sofr_spread_bps": 18.2,
+   "rrr_sofr_spread_bps": 18.7,
    "adj_opex": 132806000.0,
    "adj_ebitda": 175910000.0,
    "on_platform_pct": null,
@@ -398,12 +398,8 @@
   }
  ],
  "usdc": {
-  "circulating": 69193261897.12514,
+  "circulating": 69161021683.42311,
   "history": [
-   [
-    1763942400,
-    73528219054
-   ],
    [
     1764028800,
     74318651397
@@ -1999,12 +1995,16 @@
    [
     1798416000,
     69340228792
+   ],
+   [
+    1798502400,
+    69178772703
    ]
   ]
  },
  "usyc": {
   "aum": 2524604364,
-  "updated": "2026-12-28T22:33:55.000Z"
+  "updated": "2026-12-29T07:14:46.000Z"
  },
  "sofr": [
   {
@@ -2571,15 +2571,15 @@
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 69193261897.12514,
+  "usdc_circulating": 69161021683.42311,
   "sofr_latest": 4.22,
   "fee_drag_bps": 14.4,
   "implied_rrr_pct": 4.076,
-  "gross_income_run_rate": 2820441902.7982354,
-  "per_100bp_gross": 691932618.9712514,
-  "per_25bp_gross": 172983154.74281284,
-  "per_100bp_net_to_circle": 354269500.9132807,
-  "per_25bp_net_to_circle": 88567375.22832018,
+  "gross_income_run_rate": 2819127733.6553564,
+  "per_100bp_gross": 691610216.8342311,
+  "per_25bp_gross": 172902554.20855778,
+  "per_100bp_net_to_circle": 354104431.01912636,
+  "per_25bp_net_to_circle": 88526107.75478159,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
