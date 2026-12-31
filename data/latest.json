@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T06:34:48+00:00",
+ "fetched_at": "2026-12-31T19:55:17+00:00",
  "config": {
   "net_passthrough": 0.512,
   "reserve_fund_share": 0.846,
@@ -8,7 +8,7 @@
   "circle_cik": "0001876042"
  },
  "sofr_quarterly_avg": {
-  "2026Q4": 3.9735,
+  "2026Q4": 3.9772,
   "2026Q3": 3.6698,
   "2026Q2": 3.619,
   "2026Q1": 3.6577,
@@ -398,7 +398,7 @@
   }
  ],
  "usdc": {
-  "circulating": 68972483483.6119,
+  "circulating": 69005916806.72142,
   "history": [
    [
     1764201600,
@@ -2003,14 +2003,10 @@
   ]
  },
  "usyc": {
-  "aum": 2525280179,
-  "updated": "2026-12-31T06:33:55.000Z"
+  "aum": 2526403947,
+  "updated": "2026-12-31T19:54:53.000Z"
  },
  "sofr": [
-  {
-   "date": "2026-12-15",
-   "rate": 4.2
-  },
   {
    "date": "2026-12-16",
    "rate": 4.18
@@ -2046,17 +2042,21 @@
   {
    "date": "2026-12-29",
    "rate": 4.21
+  },
+  {
+   "date": "2026-12-30",
+   "rate": 4.2
   }
  ],
  "treasury": {
-  "Date": "12/30/2026",
-  "1 Mo": "4.33",
+  "Date": "12/31/2026",
+  "1 Mo": "4.37",
   "3 Mo": "4.46",
-  "6 Mo": "4.62",
-  "1 Yr": "4.74"
+  "6 Mo": "4.66",
+  "1 Yr": "4.82"
  },
  "crcl": {
-  "price": 43.38,
+  "price": 43.695,
   "high52w": 140.0,
   "low52w": 39.22,
   "history": [
@@ -2571,19 +2571,23 @@
    [
     1798641000,
     43.38
+   ],
+   [
+    1798727400,
+    43.69
    ]
   ]
  },
  "sensitivity": {
-  "usdc_circulating": 68972483483.6119,
-  "sofr_latest": 4.21,
+  "usdc_circulating": 69005916806.72142,
+  "sofr_latest": 4.2,
   "fee_drag_bps": 14.4,
-  "implied_rrr_pct": 4.066,
-  "gross_income_run_rate": 2804545328.91393,
-  "per_100bp_gross": 689724834.8361189,
-  "per_25bp_gross": 172431208.70902973,
-  "per_100bp_net_to_circle": 353139115.4360929,
-  "per_25bp_net_to_circle": 88284778.85902323,
+  "implied_rrr_pct": 4.056,
+  "gross_income_run_rate": 2799004196.330873,
+  "per_100bp_gross": 690059168.0672143,
+  "per_25bp_gross": 172514792.01680356,
+  "per_100bp_net_to_circle": 353310294.0504137,
+  "per_25bp_net_to_circle": 88327573.51260343,
   "net_passthrough": 0.512,
   "phase_in_days_approx": 5
  }
